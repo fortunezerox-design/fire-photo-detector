@@ -1,0 +1,12 @@
+# big or machine-specific files stay on the laptop
+data/
+venv/
+.venv/
+__pycache__/
+*.pyc
+mlflow.db*
+mlruns/
+mlartifacts/
+.vercel
+GUIDE_GITHUB_DEPLOY_VIVA.md
+demo_photos/
