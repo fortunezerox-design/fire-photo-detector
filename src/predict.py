@@ -28,3 +28,5 @@ for path in paths:
         chances = torch.softmax(model(image), dim=1)[0]
     best = chances.argmax().item()
     print(f"{path}\n   answer: {CLASSES[best]} ({chances[best]:.0%})")
+    print("   all chances:", ", ".join(
+        f"{name} {chance:.1%}" for name, chance in zip(CLASSES, chances.tolist())))
